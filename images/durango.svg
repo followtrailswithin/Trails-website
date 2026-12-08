@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECE4F3"/>
+      <stop offset="100%" stop-color="#F1EAE0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#sky2)"/>
+
+  <!-- jagged peaks, nod to Durango / San Juan mountains -->
+  <path d="M0 340 L110 190 L170 260 L260 140 L340 300 L420 170 L520 320 L600 200 L700 300 L800 230 L800 560 L0 560 Z" fill="#B9A8D1" opacity="0.55"/>
+  <path d="M0 400 L130 290 L230 360 L330 260 L430 380 L540 280 L650 370 L800 300 L800 560 L0 560 Z" fill="#8BA888" opacity="0.8"/>
+
+  <!-- tree line -->
+  <g fill="#5F7A5C">
+    <path d="M90 470 L100 430 L110 470 Z"/>
+    <path d="M110 480 L122 432 L134 480 Z"/>
+    <path d="M140 475 L150 438 L160 475 Z"/>
+    <path d="M600 480 L612 435 L624 480 Z"/>
+    <path d="M630 470 L640 430 L650 470 Z"/>
+    <path d="M660 478 L670 440 L680 478 Z"/>
+  </g>
+
+  <!-- dotted trail -->
+  <path d="M30 520 C 160 500, 260 540, 400 510 C 540 480, 640 520, 780 495" fill="none" stroke="#FAF6EF" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 18" opacity="0.8"/>
+</svg>
